@@ -1,0 +1,18 @@
+title: Muskan Irfan
+permalink: /writing/:title/
+
+# Change to false when the site is ready for Google to find
+noindex: true
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - photos
+  - "research folder"
+  - "cv draft"

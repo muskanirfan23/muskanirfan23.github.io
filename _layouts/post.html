@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+<header class="bag post-bag">
+  <nav class="wrap sections" aria-label="Site">
+    <a href="{{ '/' | relative_url }}">Muskan Irfan</a>
+    <a href="{{ '/#writing' | relative_url }}">All writing</a>
+    {% include theme-switch.html %}
+  </nav>
+  <div class="wrap intro">
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="lead">{{ page.subtitle }}</p>{% endif %}
+    <p class="contents">{{ page.date | date: "%B %-d, %Y" }}</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="prose">
+{{ content }}
+  </article>
+  <aside class="after">
+    <svg class="art scribe" viewBox="-14 -20 150 100" aria-hidden="true"><path d="M-6 70q10-9 20 0t20 0 20 0 20 0 20 0" fill="none" stroke="#4169E1" stroke-width="4" stroke-linecap="round"/><image href="{{ '/chip.svg' | relative_url }}" width="76" height="60"/><g transform="translate(95 69) rotate(28)" stroke="#000" stroke-width="3" stroke-linejoin="round"><path d="M0 0L-7-15H7Z" fill="#fff"/><path d="M-7-15V-62H7V-15Z" fill="#FFD54A"/><path d="M-7-62v-9q0-4 4-4h6q4 0 4 4v9Z" fill="#E4472E"/><path d="M0 0l-2.5-5h5Z" fill="#000"/></g></svg>
+    <p>Thanks for reading. If you have a question or spot a mistake, I&rsquo;d love to hear from you.</p>
+    <p><a class="main-link" href="mailto:irfanmuskan656@gmail.com">Email me</a></p>
+    {% if page.medium %}<p><a href="{{ page.medium }}">This post on Medium</a></p>{% endif %}
+  </aside>
+</main>
+</body>
+</html>
